@@ -36,6 +36,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Learn how to push from pi to TNT repo
 * Figure out how to use qtcreator, currently just using vi
 * Create layouts
+* - Standard Patrol layout - in progress
 * Add power converter
 * Consider if battery backup is a good idea
 * Add Sense hat
