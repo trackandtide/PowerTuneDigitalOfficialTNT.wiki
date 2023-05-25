@@ -44,6 +44,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Add GPS 
 * Fix maps - Partially done, sizes are fixed but it is requesting an API key
 * Build case / mount
+* Figure out sleep / shutdown / restart strategy with door open / key in / acc / start conditions.
 
 ISSUES:
 * Did a restart and lost custom dash 1 for some reason. Need to check where saved and make sure it is not lost during update/restarts. It was only a restart when it disappeared though.
