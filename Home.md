@@ -28,5 +28,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 ## TODO:
 * autostart powertune
 * Reconfigure all layouts to suit screen (lot of work, maybe just important / often used ones)
-
+* Edit all git references to point to TNT repo
+* Learn how to push from pi to TNT repo
+* Figure out how to use qtcreator, currently just using vi
 * Create layouts
