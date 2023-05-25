@@ -7,26 +7,26 @@ NOTE: I would not suggest anyone else use this repo, it is just a place to colle
 ***
 
 We have the following components so far:
-Wisecoco 3840 x 1100 widescreen 
-Raspberry pi 4 B 8gb
-Dual Canbus Pi hat
-Desktop Ubuntu 20.04 in VM
-Pi OS 64 bit desktop version was installed 
+* Wisecoco 3840 x 1100 widescreen 
+* Raspberry pi 4 B 8gb
+* Dual Canbus Pi hat
+* Desktop Ubuntu 20.04 in VM
+* Pi OS 64 bit desktop version was installed 
 
 We did many attempts to use cross compilation but gave up after countless issues getting the setup to cross compile. In the end we used apt to get the qt   packages.
 
 
 ## # DONE:
-Setup cross compile environment. - Given up
-Setup install with PowerTune - Partially working so far. Not all dash layouts are available and due to the widescreen the layouts are all weird.
-Make app work in cli. - Done. required adding a startPowerTune.sh script with screen size, QT_QPA_PLATFORM=eglfs & the executable location.
-Setup boot to cli 
-Increase size of select boxes on Dash Sel. page
-Adjust size of onscreen keyboard and top handle to liking
+* Setup cross compile environment. - Given up
+* Setup install with PowerTune - Partially working so far. Not all dash layouts are available and due to the widescreen the layouts are all weird.
+* Make app work in cli. - Done. required adding a startPowerTune.sh script with screen size, QT_QPA_PLATFORM=eglfs & the executable location.
+* Setup boot to cli 
+* Increase size of select boxes on Dash Sel. page
+* Adjust size of onscreen keyboard and top handle to liking
 
 
 ## TODO:
-autostart powertune
-Reconfigure all layouts to suit screen (lot of work, maybe just important / often used ones)
+* autostart powertune
+* Reconfigure all layouts to suit screen (lot of work, maybe just important / often used ones)
 
-Create layouts
+* Create layouts
