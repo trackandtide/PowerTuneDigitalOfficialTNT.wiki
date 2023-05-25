@@ -23,12 +23,23 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Setup boot to cli 
 * Increase size of select boxes on Dash Sel. page
 * Adjust size of onscreen keyboard and top handle to liking
+* Layout - Gauges - GPS - Corrected but issue with API key
+* 
 
 
 ## TODO:
 * autostart powertune
 * Reconfigure all layouts to suit screen (lot of work, maybe just important / often used ones)
+** Layout - Mediaplayer
+** 
 * Edit all git references to point to TNT repo
 * Learn how to push from pi to TNT repo
 * Figure out how to use qtcreator, currently just using vi
 * Create layouts
+* Add power converter
+* Consider if battery backup is a good idea
+* Add Sense hat
+* Add GPS 
+* Fix maps - Partially done, sizes are fixed but it is requesting an API key
+* Build case / mount
+
