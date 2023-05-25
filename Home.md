@@ -24,7 +24,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Increase size of select boxes on Dash Sel. page
 * Adjust size of onscreen keyboard and top handle to liking
 * Layout - Gauges - GPS - Corrected but issue with API key
-* 
+* PowerTune.service created and enabled
 
 
 ## TODO:
@@ -45,3 +45,5 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Fix maps - Partially done, sizes are fixed but it is requesting an API key
 * Build case / mount
 
+ISSUES:
+* Did a restart and lost custom dash 1 for some reason. Need to check where saved and make sure it is not lost during update/restarts. It was only a restart when it disappeared though.
