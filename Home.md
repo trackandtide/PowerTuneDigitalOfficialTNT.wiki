@@ -16,7 +16,7 @@ We have the following components so far:
 We did many attempts to use cross compilation but gave up after countless issues getting the setup to cross compile. In the end we used apt to get the qt   packages.
 
 
-## # DONE:
+## DONE:
 * Setup cross compile environment. - Given up
 * Setup install with PowerTune - Partially working so far. Not all dash layouts are available and due to the widescreen the layouts are all weird.
 * Make app work in cli. - Done. required adding a startPowerTune.sh script with screen size, QT_QPA_PLATFORM=eglfs & the executable location.
