@@ -1,8 +1,10 @@
-Welcome to the PowerTuneDigitalOfficialTNT wiki!
+# At Track & Tide we are trying to make our own dash for our 4x4 vehicle. 
 
-At Track & Tide we are trying to make our own dash for our 4x4 vehicle. 
+***
 
 NOTE: I would not suggest anyone else use this repo, it is just a place to collect our thoughts and keep our files for updates as if we do an update/recovery it would wipe all our changes/settings using the standard repo.
+
+***
 
 We have the following components so far:
 Wisecoco 3840 x 1100 widescreen 
@@ -14,7 +16,7 @@ Pi OS 64 bit desktop version was installed
 We did many attempts to use cross compilation but gave up after countless issues getting the setup to cross compile. In the end we used apt to get the qt   packages.
 
 
-DONE:
+## # DONE:
 Setup cross compile environment. - Given up
 Setup install with PowerTune - Partially working so far. Not all dash layouts are available and due to the widescreen the layouts are all weird.
 Make app work in cli. - Done. required adding a startPowerTune.sh script with screen size, QT_QPA_PLATFORM=eglfs & the executable location.
@@ -23,7 +25,7 @@ Increase size of select boxes on Dash Sel. page
 Adjust size of onscreen keyboard and top handle to liking
 
 
-TODO:
+## TODO:
 autostart powertune
 Reconfigure all layouts to suit screen (lot of work, maybe just important / often used ones)
 
