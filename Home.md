@@ -55,6 +55,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 * * Detect display type
 * * Test if it has the brightness option
 * * Apply change to brightness as requested, will require updating powertunes default drag down control
+* * Add light sensor to control brightness and extra button for override with standard controls
 
 
 ## ISSUES:
