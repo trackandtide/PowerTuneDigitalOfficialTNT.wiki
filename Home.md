@@ -33,7 +33,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Reconfigure all layouts to suit screen (lot of work, maybe just important / often used ones)
 * * Layout - Mediaplayer
 * * Increase size of buttons on all menus
-* * Either contain to a more square aspect ratio or add scroll to the configure Main, ?? tabs. So the interface does not overflow the screen. Possibly a setup config file with all the sizes would be suitable. 
+* * Either contain to a more square aspect ratio or add scroll to the configure Main, ??, Network tabs. So the interface does not overflow the screen. Possibly a setup config file with all the sizes would be suitable. 
 * Edit all git references to point to TNT repo
 * Learn how to push from pi to TNT repo
 * Figure out how to use qtcreator, currently just using vi
@@ -55,7 +55,9 @@ We did many attempts to use cross compilation but gave up after countless issues
 
 ## NOTES:
 * Source goes in /home/pi/src 
-* Build goes in /home/pi/build v5 or /home/pi/building v4
-* v4 or v5 is determined if there is a /home/root directory from a yocto build for v5
+* Build goes in /home/pi/build v5 
+* Build goes in /home/pi/building v4
+* v4 or v5 is determined if there is a /home/root directory from the yocto build for v5
 * User dashboards go in /home/pi/UserDashboards
+* Some images go in /home/pi/Logo
 
