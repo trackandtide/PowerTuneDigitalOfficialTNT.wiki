@@ -38,8 +38,8 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Learn how to push from pi to TNT repo
 * Figure out how to use qtcreator, currently just using vi
 * Hide mouse cursor (inactive or location).  
-* * Test 1 - Hide in main.cpp using #include <QCursor>  and app.setOverrideCursor( QCursor( Qt::BlankCursor ) ); in the main. Outcome: hides cursor always.
-* * Test 2 - Hide mouse in startupscript #export QT_QPA_EGLFS_HIDECURSOR=1 Outdome: hides mouse completely does not show when moving so you don't know where it is. 
+* * Test 1 - Hide in main.cpp using `#include <QCursor>`  and `app.setOverrideCursor( QCursor( Qt::BlankCursor ) );` in the main. Outcome: hides cursor always.
+* * Test 2 - Hide mouse in startupscript `#export QT_QPA_EGLFS_HIDECURSOR=1` Outdome: hides mouse completely does not show when moving so you don't know where it is. 
 
 * Create layouts
 * * Standard Patrol dash layout - in progress
