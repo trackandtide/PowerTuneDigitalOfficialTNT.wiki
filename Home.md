@@ -32,10 +32,13 @@ We did many attempts to use cross compilation but gave up after countless issues
 ## TODO:
 * Reconfigure all layouts to suit screen (lot of work, maybe just important / often used ones)
 ** Layout - Mediaplayer
+** Increase size of buttons on all menus
+** Either contain to a more square aspect ratio or add scroll to the configure Main, ?? tabs. So the interface does not overflow the screen. Possibly a setup config file with all the sizes would be suitable. 
 ** 
 * Edit all git references to point to TNT repo
 * Learn how to push from pi to TNT repo
 * Figure out how to use qtcreator, currently just using vi
+
 * Create layouts
 * * Standard Patrol dash layout - in progress
 * * TNT themed dash layout
