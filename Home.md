@@ -47,5 +47,13 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Build case / mount
 * Figure out sleep / shutdown / restart strategy with door open / key in / acc / start conditions.
 
-ISSUES:
+## ISSUES:
 * Did a restart and lost custom dash 1 for some reason. Need to check where saved and make sure it is not lost during update/restarts. It was only a restart when it disappeared though.
+
+
+## NOTES:
+* Source goes in /home/pi/src 
+* Build goes in /home/pi/build v5 or /home/pi/building v4
+* v4 or v5 is determined if there is a /home/root directory from a yocto build for v5
+* User dashboards go in /home/pi/UserDashboards
+
