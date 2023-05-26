@@ -25,10 +25,11 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Adjust size of onscreen keyboard and top handle to liking
 * Layout - Gauges - GPS - Corrected but issue with API key
 * PowerTune.service created and enabled
+* autostart powertune
+
 
 
 ## TODO:
-* autostart powertune
 * Reconfigure all layouts to suit screen (lot of work, maybe just important / often used ones)
 ** Layout - Mediaplayer
 ** 
