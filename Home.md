@@ -51,6 +51,11 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Fix maps - Partially done, sizes are fixed but it is requesting an API key
 * Build case / mount
 * Figure out sleep / shutdown / restart strategy with door open / key in / acc / start conditions.
+* Use ddcutil to control the display brightness over hdmi
+* * Detect display type
+* * Test if it has the brightness option
+* * Apply change to brightness as requested, will require updating powertunes default drag down control
+
 
 ## ISSUES:
 * Did a restart and lost custom dash 1 for some reason. Need to check where saved and make sure it is not lost during update/restarts. It was only a restart when it disappeared though.
