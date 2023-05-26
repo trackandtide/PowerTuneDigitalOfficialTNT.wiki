@@ -51,7 +51,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Fix maps - Partially done, sizes are fixed but it is requesting an API key
 * Build case / mount
 * Figure out sleep / shutdown / restart strategy with door open / key in / acc / start conditions.
-* Use ddcutil to control the display brightness over hdmi. Example `ddcutil setvcp 10 100` or `ddcutil setvcp 10 100 --bus 21` set Display 1 to 100%. 10 is the id for Brightness and 100 is the % of brightness capable.
+* Use ddcutil to control the display brightness over hdmi. Example `ddcutil setvcp 10 100` or `ddcutil setvcp 10 100 --bus 21` set Display 1 to 100%. 10 is the id for Brightness and 100 is the % of brightness capable. For multiple displays check ddcutil detect --verbose, the I2C bus location of /dev/i2c-21 in the prior example means you can use the 21 for the bus ID to affect only that screen(i think).
 * * Detect display type
 * * Test if it has the brightness option
 * * Apply change to brightness as requested, will require updating powertunes default drag down control
