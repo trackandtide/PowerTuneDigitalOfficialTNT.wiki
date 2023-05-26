@@ -2,18 +2,18 @@
 
 ***
 
-NOTE: I would not suggest anyone else use this repo, it is just a place to collect our thoughts and keep our files for updates as if we do an update/recovery it would wipe all our changes/settings using the standard repo.
+NOTE: I would not suggest anyone else use this repo or copy this idea, we just don't know if it is going to work out yet. This is just a place to collect our thoughts and keep our files for updates as if we do an update/recovery it would wipe all our changes/settings using the standard repo.
 
 ***
 
 We have the following components so far:
-* Wisecoco 3840 x 1100 widescreen 
+* Wisecoco 14inch ultrawide 3840 x 1100px (Physical 354x154mm)(Screen 346x101mm)
 * Raspberry pi 4 B 8gb
 * Dual Canbus Pi hat
 * Desktop Ubuntu 20.04 in VM
 * Pi OS 64 bit desktop version was installed 
 
-We did many attempts to use cross compilation but gave up after countless issues getting the setup to cross compile. In the end we used apt to get the qt   packages.
+We did many attempts to use cross compilation but gave up after countless issues getting the setup to cross compile. In the end we used apt to get the qt packages and are compiling on device.
 
 
 ## DONE:
