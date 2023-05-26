@@ -26,7 +26,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Layout - Gauges - GPS - Corrected but issue with API key
 * PowerTune.service created and enabled
 * autostart powertune
-
+* Increase console text size with `sudo dpkg-reconfigure console-setup` Encoding = UTF-8,  Character set to support=Guess optimal character set, Font = TerminusBold, Font size= 16x32.
 
 
 ## TODO:
@@ -37,6 +37,9 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Edit all git references to point to TNT repo
 * Learn how to push from pi to TNT repo
 * Figure out how to use qtcreator, currently just using vi
+* Hide mouse cursor (inactive or location).  
+* * Test 1 - Hide in main.cpp using #include <QCursor>  and app.setOverrideCursor( QCursor( Qt::BlankCursor ) ); in the main. Outcome: hides cursor always.
+* * Test 2 - Hide mouse in startupscript #export QT_QPA_EGLFS_HIDECURSOR=1 Outdome: hides mouse completely does not show when moving so you don't know where it is. 
 
 * Create layouts
 * * Standard Patrol dash layout - in progress
