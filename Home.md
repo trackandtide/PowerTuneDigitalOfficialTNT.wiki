@@ -27,6 +27,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 * PowerTune.service created and enabled
 * autostart powertune
 * Increase console text size with `sudo dpkg-reconfigure console-setup` Encoding = UTF-8,  Character set to support=Guess optimal character set, Font = TerminusBold, Font size= 16x32.
+* Updated splashscreen image (not animated)
 
 
 ## TODO:
@@ -70,4 +71,5 @@ We did many attempts to use cross compilation but gave up after countless issues
 * v4 or v5 is determined if there is a /home/root directory from the yocto build for v5
 * User dashboards go in /home/pi/UserDashboards
 * Some images go in /home/pi/Logo
+* Cannot get Gif's to run with modified code for the Splash Screen. Tried AnimatedImage, image will shows but does not animate. Tried re-making gifs without optimisation and still failed. Note gifs also in the desktop would not animate, but in the browser they would.
 
