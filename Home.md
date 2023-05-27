@@ -26,7 +26,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Layout - Gauges - GPS - Corrected but issue with API key
 * PowerTune.service created and enabled
 * autostart powertune
-* Increase console text size with `sudo dpkg-reconfigure console-setup` Encoding = UTF-8,  Character set to support=Guess optimal character set, Font = TerminusBold, Font size= 16x32.
+* Increase console text size with `sudo dpkg-reconfigure console-setup` Encoding = UTF-8,  Character set to support=Guess optimal character set, Font = TerminusBold, Font size= 16x32. 
 * Updated splashscreen image (not animated)
 
 
