@@ -60,6 +60,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 
 ## ISSUES:
 * Did a restart and lost custom dash 1 for some reason. Need to check where saved and make sure it is not lost during update/restarts. It was only a restart when it disappeared though.
+* Need to check why different dashboard sets appear depending on how the program is started. Service vs direct call of startupscript.
 
 
 ## NOTES:
