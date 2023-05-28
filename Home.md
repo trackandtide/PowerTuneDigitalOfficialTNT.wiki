@@ -71,5 +71,5 @@ We did many attempts to use cross compilation but gave up after countless issues
 * v4 or v5 is determined if there is a /home/root directory from the yocto build for v5
 * User dashboards go in /home/pi/UserDashboards
 * Some images go in /home/pi/Logo
-* Cannot get Gif's to run with modified code for the Splash Screen. Tried AnimatedImage, image will shows but does not animate. Tried re-making gifs without optimisation and still failed. Note gifs also in the desktop would not animate, but in the browser they would.
+* Cannot get Gif's to run with modified code for the Splash Screen. Tried AnimatedImage, image will shows but does not animate. Tried re-making gifs without optimisation and still failed. Made a standalone example and also added to settings screen with success. Maybe too much processing load for the splash as it loads the dashes.
 
