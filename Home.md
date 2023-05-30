@@ -21,13 +21,17 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Setup install with PowerTune - Partially working so far. Not all dash layouts are available and due to the widescreen the layouts are all weird.
 * Make app work in cli. - Done. required adding a startPowerTune.sh script with screen size, QT_QPA_PLATFORM=eglfs & the executable location.
 * Setup boot to cli 
-* Increase size of select boxes on Dash Sel. page
 * Adjust size of onscreen keyboard and top handle to liking
 * Layout - Gauges - GPS - Corrected but issue with API key
+* Layout - Settings->Main - Center and scale to fit interface
+* Layout - Settings->Senshat - Scale Switches x 3 and change grid to suit 2 col 3 row setup
+* Layout - Settings->Dash Sel. - Increase select box sizes
+* Layout - Settings->Network - Increase flick text area size, adjust button/input grid to fit.
 * PowerTune.service created and enabled
 * autostart powertune
 * Increase console text size with `sudo dpkg-reconfigure console-setup` Encoding = UTF-8,  Character set to support=Guess optimal character set, Font = TerminusBold, Font size= 16x32. 
 * Updated splashscreen image (not animated)
+
 
 
 ## TODO:
@@ -71,5 +75,5 @@ We did many attempts to use cross compilation but gave up after countless issues
 * v4 or v5 is determined if there is a /home/root directory from the yocto build for v5
 * User dashboards go in /home/pi/UserDashboards
 * Some images go in /home/pi/Logo
-* Cannot get Gif's to run with modified code for the Splash Screen. Tried AnimatedImage, image will shows but does not animate. Tried re-making gifs without optimisation and still failed. Made a standalone example and also added to settings screen with success. Maybe too much processing load for the splash as it loads the dashes. Also tried `Video {}`, it does not show at all and it has error `failed to start video service due to main thread blocked`
+* Cannot get Gif's to run with modified code for the Splash Screen. Tried AnimatedImage, image will shows but does not animate. Tried re-making gifs without optimisation and still failed. Made a standalone example and also added to settings screen with success. Maybe too much processing load for the splash as it loads the dashes. Also tried `Video {}`, it does not show at all and it has error `failed to start video service due to main thread blocked`. Broke the pages loading when editing Main.qml and the firstdash would not load and overwrite the Intro.qml and that allowed the if animation to be played.
 
