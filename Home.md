@@ -31,6 +31,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 * autostart powertune
 * Increase console text size with `sudo dpkg-reconfigure console-setup` Encoding = UTF-8,  Character set to support=Guess optimal character set, Font = TerminusBold, Font size= 16x32. 
 * Updated splashscreen image (not animated)
+* Added new Tab "Style" for the settings tabs. So far can change background color of the settings pages.
 
 
 
@@ -49,6 +50,8 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Create layouts
 * * Standard Patrol dash layout - in progress
 * * TNT themed dash layout
+* Settings Style's - add Font details (size, color, face) for Tabs(selected/not), Labels, contrasting label, etc...
+
 * Add power converter
 * Consider if battery backup is a good idea
 * Add Sense hat
