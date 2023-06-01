@@ -2,7 +2,7 @@
 
 ***
 
-NOTE: I would not suggest anyone else use this repo or copy this idea, we just don't know if it is going to work out yet. This is just a place to collect our thoughts and keep our files for updates as if we do an update/recovery it would wipe all our changes/settings using the standard repo.
+NOTE: I would not suggest anyone else use this repo or copy this idea, we just don't know if it is going to work out yet. This is just a place to collect our thoughts and keep our files for updates as if we do an update/recovery it would wipe all our changes/settings using the standard repo. This wiki is also NOT a HOW TO, it is a hint so we remember what we are doing and what was done, as such there are lots of gaps in the information.
 
 ***
 
@@ -31,7 +31,19 @@ We did many attempts to use cross compilation but gave up after countless issues
 * autostart powertune
 * Increase console text size with `sudo dpkg-reconfigure console-setup` Encoding = UTF-8,  Character set to support=Guess optimal character set, Font = TerminusBold, Font size= 16x32. 
 * Updated splashscreen image (not animated)
-* Added new Tab "Style" for the settings tabs. So far can change background color of the settings pages.
+* Added new Tab "Style" for the settings tabs. 
+* * Style - Background color (also active tab)
+* * Style - Inactive Tab color
+* * Style - Tab font (Active & Inactive)
+* * Style - Tab font color
+* * Style - Inactive Tab font color
+* * Style - Label font
+* * Style - Label color
+* * Style - Secondary Label font
+* * Style - Secondary Label color
+
+
+* Added Plymouth. Edited pix theme to add cummins logo. Edited /boot/config files to remove display of logging. Running into some issues with Rebooting through Powertune interface where it shows the splash then blank screen, lights on pi, but no change tty or ssh in. Hard reset boots fine. Checked code seems like a simple sudo reboot is called so unsure why it would be an issue. All reboots from ssh or tty direct work fine though.
 
 
 
