@@ -62,8 +62,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Create layouts
 * * Standard Patrol dash layout - in progress
 * * TNT themed dash layout
-* Settings Style's - add Font details (size, color, face) for Tabs(selected/not), Labels, contrasting label, etc...
-
+* Settings Style's - add Font details (size, color, face) for Tabs(selected/not), Labels, contrasting label, etc... DONE MOSTLY - need to do, input fields, small & large switch version.
 * Add power converter
 * Consider if battery backup is a good idea
 * Add Sense hat
@@ -71,10 +70,10 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Fix maps - Partially done, sizes are fixed but it is requesting an API key
 * Build case / mount
 * Figure out sleep / shutdown / restart strategy with door open / key in / acc / start conditions.
-* Use ddcutil to control the display brightness over hdmi. Example `ddcutil setvcp 10 100` or `ddcutil setvcp 10 100 --bus 21` set Display 1 to 100%. 10 is the id for Brightness and 100 is the % of brightness capable. For multiple displays check ddcutil detect --verbose, the I2C bus location of /dev/i2c-21 in the prior example means you can use the 21 for the bus ID to affect only that screen(i think).
-* * Detect display type
-* * Test if it has the brightness option
-* * Apply change to brightness as requested, will require updating powertunes default drag down control
+* Use ddcutil to control the display brightness over hdmi. C Api available but here command line examples shown `ddcutil setvcp 10 100` or `ddcutil setvcp 10 100 --bus 21` set Display 1 to 100%. 10 is the id for Brightness and 100 is the % of brightness capable. For multiple displays check ddcutil detect --verbose, the I2C bus location of /dev/i2c-21 in the prior example means you can use the 21 for the bus ID to affect only that screen(i think).
+* * Detect display type (ddcutil detect?)
+* * Test if it has the brightness option (ddcutil getvcp 10)
+* * Apply change to brightness as requested, will require updating powertunes default drag down control (find all monitors & store. read and store display brightness/'s. On open panel Create a slider or + - buttons for each monitor. Check brightness (not sure about how quickly this can be called for a slider). Update stored brightness and display value + update slider to position. On + - press or slider position change by user update brightness.
 * * Add light sensor to control brightness and extra button for override with standard controls
 
 
