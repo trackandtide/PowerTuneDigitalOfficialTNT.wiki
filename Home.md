@@ -93,4 +93,5 @@ We did many attempts to use cross compilation but gave up after countless issues
 * User dashboards go in /home/pi/UserDashboards
 * Some images go in /home/pi/Logo
 * Cannot get Gif's to run with modified code for the Splash Screen. Tried AnimatedImage, image will shows but does not animate. Tried re-making gifs without optimisation and still failed. Made a standalone example and also added to settings screen with success. Maybe too much processing load for the splash as it loads the dashes. Also tried `Video {}`, it does not show at all and it has error `failed to start video service due to main thread blocked`. Broke the pages loading when editing Main.qml and the firstdash would not load and overwrite the Intro.qml and that allowed the if animation to be played.
+* Dual can bus can be setup to speak to itself for testing. Add `dtoverlay=mcp2515-can0,oscillator=16000000,interrupt=23` `dtoverlay=mcp2515-can1,oscillator=16000000,interrupt=25` and `dtoverlay=spi-bcm2835-overlay` to /boot/config.txt. Can 0 is setup by powertune, second can be setup with `sudo ip link set can1 up type can bitrate 500000`. 
 
