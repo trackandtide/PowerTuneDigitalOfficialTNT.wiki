@@ -10,6 +10,9 @@ We have the following components so far:
 * Wisecoco 14inch ultrawide 3840 x 1100px (Physical 354x154mm)(Screen 346x101mm)
 * Raspberry pi 4 B 8gb
 * Dual Canbus Pi hat
+* GLONASS NEO-M8N GPS Module UBLOX GPS 
+* GPS antenna 3m with SMA connector
+* 9-DOF Orientation / Rotation / Gforce etc IMU - BNO085
 * Desktop Ubuntu 20.04 in VM
 * Pi OS 64 bit desktop version was installed 
 
@@ -44,7 +47,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 
 
 * Added Plymouth. Edited pix theme to add cummins logo. Edited /boot/config files to remove display of logging. Running into some issues with Rebooting through Powertune interface where it shows the splash then blank screen, lights on pi, but no change tty or ssh in. Hard reset boots fine. Checked code seems like a simple sudo reboot is called so unsure why it would be an issue. All reboots from ssh or tty direct work fine though.
-
+* Connect GPS module - vcc, gnd, (tx on gps to rx(pin10 aka gpio15) on pi). Remove from /boot/cmdline.txt the following text `console=serial0,115200`.  Stop and disable the ttyAMA0 services with `sudo systemctl stop serial-getty@ttyAMA0.service` and `sudo systemctl disable serial-getty@ttyAMA0.service`.
 
 
 ## TODO:
