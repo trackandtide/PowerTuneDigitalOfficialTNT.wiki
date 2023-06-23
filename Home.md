@@ -4,6 +4,8 @@
 
 NOTE: I would not suggest anyone else use this repo or copy this idea, we just don't know if it is going to work out yet. This is just a place to collect our thoughts and keep our files for updates as if we do an update/recovery it would wipe all our changes/settings using the standard repo. This wiki is also NOT a HOW TO, it is a hint so we remember what we are doing and what was done, as such there are lots of gaps in the information.
 
+NOTE 2: Github is not up to date with the wiki notes, when a complete stable setup is complete it will be updated.
+
 ***
 
 We have the following components so far:
@@ -12,7 +14,7 @@ We have the following components so far:
 * Dual Canbus Pi hat
 * GLONASS NEO-M8N GPS Module UBLOX GPS 
 * GPS antenna 3m with SMA connector
-* 9-DOF Orientation / Rotation / Gforce etc IMU - BNO085
+* 9-DOF Orientation / Rotation / Gforce etc IMU - BNO085 (Did not work reliably with i2c using hardware at many tested frequencies inc recommended 400000 at which it did not work at all, i2c software tests were better but still unreliable)
 * Desktop Ubuntu 20.04 in VM
 * Pi OS 64 bit desktop version was installed 
 
