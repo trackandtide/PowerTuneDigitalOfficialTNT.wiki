@@ -11,7 +11,7 @@ NOTE 2: Github is not up to date with the wiki notes, when a complete stable set
 We have the following components so far:
 * Wisecoco 14inch ultrawide 3840 x 1100px (Physical 354x154mm)(Screen 346x101mm)
 * Raspberry pi 4 B 8gb
-* Dual Canbus Pi hat
+* Dual Canbus Pi hat (have since purchasing found there was a newer version with power converter on the hat)
 * GLONASS NEO-M8N GPS Module UBLOX GPS 
 * GPS antenna 3m with SMA connector
 * 9-DOF Orientation / Rotation / Gforce etc IMU - BNO085 (Did not work reliably with i2c using hardware at many tested frequencies inc recommended 400000 at which it did not work at all, i2c software tests were better but still unreliable)
