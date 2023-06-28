@@ -15,7 +15,6 @@ We have the following components so far:
 * GLONASS NEO-M8N GPS Module UBLOX GPS 
 * GPS antenna 3m with SMA connector
 * 9-DOF Orientation / Rotation / Gforce etc IMU - BNO085 (Did not work reliably with i2c using hardware at many tested frequencies inc recommended 400000 at which it did not work at all, i2c software tests were better but still unreliable)
-* Desktop Ubuntu 20.04 in VM
 * Pi OS 64 bit desktop version was installed 
 
 We did many attempts to use cross compilation but gave up after countless issues getting the setup to cross compile. In the end we used apt to get the qt packages and are compiling on device.
