@@ -74,8 +74,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Settings Style's - add Font details (size, color, face) for Tabs(selected/not), Labels, contrasting label, etc... DONE MOSTLY - need to do, input fields, small & large switch version.
 * Add power converter
 * Consider if battery backup is a good idea
-* Add Sense hat
-* Add GPS 
+* Add 9 dof and create vehicle pitch and roll graphics
 * Fix maps - Partially done, sizes are fixed but it is requesting an API key
 * Build case / mount
 * Figure out sleep / shutdown / restart strategy with door open / key in / acc / start conditions.
