@@ -50,6 +50,10 @@ We did many attempts to use cross compilation but gave up after countless issues
 
 * Added Plymouth. Edited pix theme to add cummins logo. Edited /boot/config files to remove display of logging. Running into some issues with Rebooting through Powertune interface where it shows the splash then blank screen, lights on pi, but no change tty or ssh in. Hard reset boots fine. Checked code seems like a simple sudo reboot is called so unsure why it would be an issue. All reboots from ssh or tty direct work fine though.
 * Connect GPS module - vcc, gnd, (tx on gps to rx(pin10 aka gpio15) on pi). Remove from /boot/cmdline.txt the following text `console=serial0,115200`.  Stop and disable the ttyAMA0 services with `sudo systemctl stop serial-getty@ttyAMA0.service` and `sudo systemctl disable serial-getty@ttyAMA0.service`.
+* Created a sample Navigation layout with ability to overlay gauges.
+* * Added Gauges/createGPS.js based off createText but with all parameters removed(need to make it configurable later)
+* * Modified dash3 to have a new Add GPS button (this made the button layout uneven, need to add to other user dash's or make a separate dedicated one)
+* * Updated the qrc file to include the new file
 
 
 ## TODO:
