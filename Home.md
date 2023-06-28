@@ -71,6 +71,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Create layouts
 * * Standard Patrol dash layout - in progress
 * * TNT themed dash layout
+* * GPS / Maps background with overlay gauges - in progress
 * Settings Style's - add Font details (size, color, face) for Tabs(selected/not), Labels, contrasting label, etc... DONE MOSTLY - need to do, input fields, small & large switch version.
 * Add power converter
 * Consider if battery backup is a good idea
