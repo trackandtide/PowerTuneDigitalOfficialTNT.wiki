@@ -86,6 +86,9 @@ We did many attempts to use cross compilation but gave up after countless issues
 * 9-DOF - trouble shoot i2c and also try SPI and Uart. Note though the gps is currently using uart. Update Sense settings page and other dash's eg, gforce to use the new device.
 
 
+* Update the touchDoubleTapDistance as it is currently to hard to double tap with the pixel density.
+
+
 ## ISSUES:
 * Did a restart and lost custom dash 1 for some reason. Need to check where saved and make sure it is not lost during update/restarts. It was only a restart when it disappeared though.
 * Need to check why different dashboard sets appear depending on how the program is started. Service vs direct call of startupscript.
