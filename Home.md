@@ -69,7 +69,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 
 * Create layouts
 * * Standard Patrol dash layout - in progress
-* * TNT themed dash layout
+* * TNT themed dash layout - in progress
 * * GPS / Maps background with overlay gauges - in progress
 * Settings Style's - add Font details (size, color, face) for Tabs(selected/not), Labels, contrasting label, etc... DONE MOSTLY - need to do, input fields, small & large switch version.
 * Add power converter
@@ -84,6 +84,14 @@ We did many attempts to use cross compilation but gave up after countless issues
 * * Apply change to brightness as requested, will require updating powertunes default drag down control (find all monitors & store. read and store display brightness/'s. On open panel Create a slider or + - buttons for each monitor. Check brightness (not sure about how quickly this can be called for a slider). Update stored brightness and display value + update slider to position. On + - press or slider position change by user update brightness.
 * * Add light sensor to control brightness and extra button for override with standard controls
 * 9-DOF - trouble shoot i2c and also try SPI and Uart. Note though the gps is currently using uart. Update Sense settings page and other dash's eg, gforce to use the new device.
+* Test with bluetooth - edit  /etc/systemd/system/dbus-org.bluez.service 
+"ExecStart=/usr/lib/bluetooth/bluetoothd -C"
+"ExecStartPost=/usr/bin/sdptool add SP"
+
+Start bluetooth daemon "systemctl start bluetooth"
+Run bluetoothctl
+"power on"
+................
 
 
 * Update the touchDoubleTapDistance as it is currently to hard to double tap with the pixel density.
