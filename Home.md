@@ -75,26 +75,30 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Add power converter
 * Consider if battery backup is a good idea
 * Add 9 dof and create vehicle pitch and roll graphics
-* Fix maps - Partially done, sizes are fixed but it is requesting an API key
-* Build case / mount
+* Fix maps - Partially complete, created a clean background item that can be place for full screen map. Needed a in-between http server to point the QT map request to so it could modify the tiles used. Need to make more modular and configurable from settings.
+* Build case / mount. 50% complete. Screen mount is made, need to make mount for Pi and add on modules so they can be remote mounted and not inaccessible behind the screen.
 * Figure out sleep / shutdown / restart strategy with door open / key in / acc / start conditions.
 * Use ddcutil to control the display brightness over hdmi. C Api available but here command line examples shown `ddcutil setvcp 10 100` or `ddcutil setvcp 10 100 --bus 21` set Display 1 to 100%. 10 is the id for Brightness and 100 is the % of brightness capable. For multiple displays check ddcutil detect --verbose, the I2C bus location of /dev/i2c-21 in the prior example means you can use the 21 for the bus ID to affect only that screen(i think).
 * * Detect display type (ddcutil detect?)
-* * Test if it has the brightness option (ddcutil getvcp 10)
+* * Test if it has the brightness option (ddcutil getvcp 10) - YES IT DOES
 * * Apply change to brightness as requested, will require updating powertunes default drag down control (find all monitors & store. read and store display brightness/'s. On open panel Create a slider or + - buttons for each monitor. Check brightness (not sure about how quickly this can be called for a slider). Update stored brightness and display value + update slider to position. On + - press or slider position change by user update brightness.
-* * Add light sensor to control brightness and extra button for override with standard controls
+* * Add light sensor to control brightness and extra button for override with standard controls - maybe only button controls, or add controls to canbus'able / daemon commands.
 * 9-DOF - trouble shoot i2c and also try SPI and Uart. Note though the gps is currently using uart. Update Sense settings page and other dash's eg, gforce to use the new device.
 * Test with bluetooth - edit  /etc/systemd/system/dbus-org.bluez.service 
-"ExecStart=/usr/lib/bluetooth/bluetoothd -C"
-"ExecStartPost=/usr/bin/sdptool add SP"
-
-Start bluetooth daemon "systemctl start bluetooth"
-Run bluetoothctl
-"power on"
+** "ExecStart=/usr/lib/bluetooth/bluetoothd -C"
+** "ExecStartPost=/usr/bin/sdptool add SP"
+** Start bluetooth daemon "systemctl start bluetooth"
+** Run "bluetoothctl"
+** "power on"
+** "sudo rfcomm bind rfcomm0 [macaddress]
+** symlink the ttyUSB0 to rfcomm0 "sudo ln -s /dev/rfcomm0 /dev/ttyUSB0"
+** if screen installed "screen /dev/ttyUSB0" and sent "atz" to check for a response. 
+** Might have missed some notes above but, if you get a response from screen, at this point it 'should' work via bluetooth instead of by usb serial.
+** Gave up on bluetooth elm327. ymmv
 ................
 
 
-* Update the touchDoubleTapDistance as it is currently to hard to double tap with the pixel density.
+* Update the touchDoubleTapDistance as it is currently to hard to double tap with the pixel density. Further reading states the items in QT are read only and double tap distance is done by the operating system. Trying scaling factors and dpi and not 100% sure but may be helping. 
 
 
 ## ISSUES:
