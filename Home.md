@@ -46,7 +46,8 @@ We did many attempts to use cross compilation but gave up after countless issues
 * * Style - Secondary Label font
 * * Style - Secondary Label color
 
-
+* Add Brightness to Canbus - Hardcoded to UDP 900 for now
+* Add SwipeView to Canbus - Hardcoded to UDP 950 for now
 * Added Plymouth. Edited pix theme to add cummins logo. Edited /boot/config files to remove display of logging. Running into some issues with Rebooting through Powertune interface where it shows the splash then blank screen, lights on pi, but no change tty or ssh in. Hard reset boots fine. Checked code seems like a simple sudo reboot is called so unsure why it would be an issue. All reboots from ssh or tty direct work fine though.
 * Connect GPS module - vcc, gnd, (tx on gps to rx(pin10 aka gpio15) on pi). Remove from /boot/cmdline.txt the following text `console=serial0,115200`.  Stop and disable the ttyAMA0 services with `sudo systemctl stop serial-getty@ttyAMA0.service` and `sudo systemctl disable serial-getty@ttyAMA0.service`.
 * Created a sample Navigation layout with ability to overlay gauges.
@@ -83,6 +84,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 * * Test if it has the brightness option (ddcutil getvcp 10) - YES IT DOES
 * * Apply change to brightness as requested, will require updating powertunes default drag down control (find all monitors & store. read and store display brightness/'s. On open panel Create a slider or + - buttons for each monitor. Check brightness (not sure about how quickly this can be called for a slider). Update stored brightness and display value + update slider to position. On + - press or slider position change by user update brightness.
 * * Add light sensor to control brightness and extra button for override with standard controls - maybe only button controls, or add controls to canbus'able / daemon commands.
+
 * 9-DOF - trouble shoot i2c and also try SPI and Uart. Note though the gps is currently using uart. Update Sense settings page and other dash's eg, gforce to use the new device.
 * Test with bluetooth - edit  /etc/systemd/system/dbus-org.bluez.service 
 ** "ExecStart=/usr/lib/bluetooth/bluetoothd -C"
