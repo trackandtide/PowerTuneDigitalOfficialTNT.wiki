@@ -54,7 +54,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 * * Added Gauges/createGPS.js based off createText but with all parameters removed(need to make it configurable later)
 * * Modified dash3 to have a new Add GPS button (this made the button layout uneven, need to add to other user dash's or make a separate dedicated one)
 * * Updated the qrc file to include the new file
-
+* Used "process" to run ddcutil takes about 7 seconds to update brightness, this may be a monitor specific issue. Default rpi brightness code commented out. Created a daemon to also control brightness. New daemon would be required for each specific device as id and location of bits would change, unless a config file was used..... (OLD NOTES - Use ddcutil to control the display brightness over hdmi. C Api available but here command line examples shown `ddcutil setvcp 10 100` or `ddcutil setvcp 10 100 --bus 21` set Display 1 to 100%. 10 is the id for Brightness and 100 is the % of brightness capable. For multiple displays check ddcutil detect --verbose, the I2C bus location of /dev/i2c-21 in the prior example means you can use the 21 for the bus ID to affect only that screen(i think). Detect display type (ddcutil detect?) Test if it has the brightness option (ddcutil getvcp 10) - YES IT DOES  Apply change to brightness as requested, will require updating powertunes default drag down control (find all monitors & store. read and store display brightness/'s. On open panel Create a slider or + - buttons for each monitor. Check brightness (not sure about how quickly this can be called for a slider). Update stored brightness and display value + update slider to position. On + - press or slider position change by user update brightness. Add light sensor to control brightness and extra button for override with standard controls - maybe only button controls, or add controls to canbus'able / daemon commands.)
 
 ## TODO:
 * Reconfigure all layouts to suit screen (lot of work, maybe just important / often used ones)
@@ -67,7 +67,6 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Hide mouse cursor (inactive or location).  
 * * Test 1 - Hide in main.cpp using `#include <QCursor>`  and `app.setOverrideCursor( QCursor( Qt::BlankCursor ) );` in the main. Outcome: hides cursor always.
 * * Test 2 - Hide mouse in startupscript `#export QT_QPA_EGLFS_HIDECURSOR=1` Outcome: hides mouse completely does not show when moving so you don't know where it is. 
-
 * Create layouts
 * * Standard Patrol dash layout - in progress
 * * TNT themed dash layout - in progress
@@ -79,11 +78,7 @@ We did many attempts to use cross compilation but gave up after countless issues
 * Fix maps - Partially complete, created a clean background item that can be place for full screen map. Needed a in-between http server to point the QT map request to so it could modify the tiles used. Need to make more modular and configurable from settings.
 * Build case / mount. 50% complete. Screen mount is made, need to make mount for Pi and add on modules so they can be remote mounted and not inaccessible behind the screen.
 * Figure out sleep / shutdown / restart strategy with door open / key in / acc / start conditions.
-* Use ddcutil to control the display brightness over hdmi. C Api available but here command line examples shown `ddcutil setvcp 10 100` or `ddcutil setvcp 10 100 --bus 21` set Display 1 to 100%. 10 is the id for Brightness and 100 is the % of brightness capable. For multiple displays check ddcutil detect --verbose, the I2C bus location of /dev/i2c-21 in the prior example means you can use the 21 for the bus ID to affect only that screen(i think).
-* * Detect display type (ddcutil detect?)
-* * Test if it has the brightness option (ddcutil getvcp 10) - YES IT DOES
-* * Apply change to brightness as requested, will require updating powertunes default drag down control (find all monitors & store. read and store display brightness/'s. On open panel Create a slider or + - buttons for each monitor. Check brightness (not sure about how quickly this can be called for a slider). Update stored brightness and display value + update slider to position. On + - press or slider position change by user update brightness.
-* * Add light sensor to control brightness and extra button for override with standard controls - maybe only button controls, or add controls to canbus'able / daemon commands.
+
 
 * 9-DOF - trouble shoot i2c and also try SPI and Uart. Note though the gps is currently using uart. Update Sense settings page and other dash's eg, gforce to use the new device.
 * Test with bluetooth - edit  /etc/systemd/system/dbus-org.bluez.service 
